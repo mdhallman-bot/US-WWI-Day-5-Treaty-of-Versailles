@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WWI Day 5 · The Treaty of Versailles</title>
+<style>
+:root{color-scheme:light;--ink:#172e34;--muted:#465c61;--line:#cbd7d4;--paper:#fffefa;--wash:#edf3ef;--brand:#21564e;--warm:#f8edda}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:1.05rem/1.55 system-ui,sans-serif}a{color:#1d5555;text-underline-offset:.16em}button,input,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{border:1px solid #6d8b85;border-radius:.45rem;background:white;padding:.42rem .7rem;text-align:left}button:hover:not(:disabled){background:var(--wash)}button:disabled{opacity:.6;cursor:default}[hidden]{display:none!important}:focus-visible{outline:3px solid #a7581d;outline-offset:4px}
+.mast{background:#173a3b;color:#fffaf0;padding:1.65rem max(1rem,calc((100% - 71rem)/2));border-bottom:5px solid #cb9f63}.mast p{margin:0;color:#dce9df}.mast h1{letter-spacing:-.028em;margin:.12rem 0;font:700 clamp(2rem,5vw,3.65rem)/1.13 Georgia,serif}
+main{max-width:73rem;margin:1.25rem auto;padding:0 1rem 3rem}h2{margin-top:0;font:700 clamp(1.65rem,4vw,2.55rem)/1.2 Georgia,serif}h3{line-height:1.3;margin-top:.35rem}p{margin:.55em 0 .8em}label{display:block;font-weight:650}input:not([type=radio]),textarea{max-width:100%;border:1px solid #758f8a;border-radius:.4rem;padding:.45rem;background:#fff}textarea{width:100%;min-height:5rem;resize:vertical;display:block;margin:.35rem 0}
+#gate,.lesson-panel,.savebar{background:var(--paper);border:1px solid var(--line);border-radius:.65rem;padding:clamp(1rem,3vw,2rem)}#gate{max-width:none}#gate:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(1rem,3vw,2rem);align-items:center}#gate .image-button img{width:100%;height:auto;margin-bottom:.4rem}#gate #alias{max-width:100%;margin-bottom:.5rem}#gateStatus:empty{margin:0}@media(max-width:850px){#gate:not([hidden]){grid-template-columns:minmax(0,1fr)}}.savebar{padding:.75rem 1rem;font-size:.93rem;display:grid;gap:.2rem;grid-template-columns:1fr auto}.savebar progress{width:100%;grid-column:1/-1;accent-color:var(--brand)}.save-status,.tools{display:flex;flex-wrap:wrap;gap:.35rem 1rem;grid-column:1/-1}.save-status,.frames,.small,figcaption{color:var(--muted);font-size:.92rem}.lesson-tabs{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0}.lesson-tabs button[aria-current]{color:white;background:var(--brand);border-color:var(--brand)}.lesson-panel{display:flow-root}.continue{display:block;margin:1.2rem 0 0 auto;background:var(--brand);color:white;border-color:var(--brand)}.continue:hover:not(:disabled){background:#173a3b;color:white}
+figure{margin:.5rem 0 1rem}.hero-image{max-width:50rem}.image-button{border:0;padding:0;display:block;background:none}.image-button img{display:block;max-width:100%;height:auto;border-radius:.5rem}.portrait{float:right;width:min(31%,15rem);margin:0 0 1rem 1.25rem}article,.callout,blockquote{padding:.75rem 1rem;border-radius:.4rem}article{border:1px solid var(--line);margin:.7rem 0;padding:1rem}.columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}.columns.two{grid-template-columns:repeat(2,minmax(0,1fr))}.callout{background:var(--wash);border-left:4px solid var(--brand);margin:.85rem 0}blockquote{background:var(--warm);border-left:4px solid #aa783c;margin:.65rem 0}.timeline{padding-left:1.5rem}.timeline li{margin:.65rem 0;padding-left:.35rem}.timeline strong{margin-right:.45rem}.choices{list-style:none;padding-left:0}.choices li{padding:.15rem 0}
+summary{font-weight:700;color:#1d5555}details{background:var(--wash);border:1px solid var(--line);padding:.6rem .8rem;border-radius:.4rem;margin:.7rem 0}.trade-table{border-collapse:collapse;margin:.75rem 0;font-size:.92rem}.trade-table :is(th,td){padding:.25rem .45rem;text-align:left;border-bottom:1px solid var(--line)}#trade-chart{max-width:35rem}#trade-chart svg{display:block;width:100%;font:15px system-ui}.trade-key{display:flex;flex-wrap:wrap;gap:1rem}
+fieldset{border:1px solid var(--line);padding:.7rem 1rem;border-radius:.45rem;margin:.7rem 0}fieldset legend{padding:0 .3rem;font-weight:650}fieldset label{font-weight:400;padding:.3rem .2rem}input[type=radio]{accent-color:var(--brand)}.feedback{padding:.5rem .7rem;background:var(--wash)}.term{border-bottom:1px dotted currentColor;cursor:help}#definition-tip{position:fixed;z-index:20;font-size:.92rem;max-width:min(19rem,calc(100vw - 16px));background:#163837;color:white;padding:.45rem .6rem;border:1px solid #e2d8a7;border-radius:.35rem;pointer-events:none}dialog{max-width:min(95vw,65rem);max-height:94vh;border:1px solid var(--line);border-radius:.6rem;color:var(--ink)}dialog::backdrop{background:#102c2bd9}#large-image{max-width:100%;max-height:72vh;object-fit:contain}
+@media(max-width:720px){.columns,.columns.two,.savebar{grid-template-columns:1fr}.portrait{width:min(39%,12rem)}.lesson-panel{padding:.95rem}}
+.vote-options{display:flex;flex-wrap:wrap;gap:.5rem}
+.vote-options label{display:flex;align-items:center;gap:.45rem;background:white;border:1px solid #6d8b85;border-radius:.45rem;cursor:pointer;padding:.5rem .7rem}
+.vote-options label:hover{background:var(--wash)}
+.vote-options label:has(:checked){background:var(--brand);color:white;border-color:var(--brand)}
+.vote-options label:has(:focus-visible){outline:3px solid #a7581d;outline-offset:3px}
+#answer-provisionalVote{min-height:3.2rem;max-width:40rem}
+</style>
+<script defer src="assets/jspdf.umd.min.js"></script>
+<style>
+.sourcepic img,#mobilize .image-button img{width:100%;height:clamp(11rem,22vw,17rem);object-fit:contain;background:#f1efe6}
+#mobilize article{margin:0}.bio{display:grid;grid-template-columns:minmax(10rem,24%) 1fr;gap:1.3rem;align-items:center}.bio p:first-child{margin-top:0}
+#peace .bio{grid-template-columns:minmax(13rem,34%) 1fr}
+#peace .sourcepic img{height:auto;max-height:25rem}
+.scenarios li{margin:.55rem 0}.readfirst{border-left:5px solid #aa783c;background:#f8edda;padding:.8rem 1rem}
+#ruling summary{font-size:1.12rem;padding:.4rem}
+@media(max-width:720px){.bio,#peace .bio{display:block}}
+</style><style>
+.army-counts{background:white;border:1px solid var(--line);padding:1rem;border-radius:.55rem;max-width:44rem}
+.army-counts div{display:grid;grid-template-columns:6.5rem 1fr 6.5rem;gap:.65rem;align-items:center;margin:.75rem 0}
+.army-counts div>span{background:#e2ebe7}.army-counts i{display:block;height:1.25rem;background:#22554e}.army-counts div+div i{background:#9a5223}
+.case-list fieldset{background:var(--paper);margin:1.15rem 0;padding:.5rem .8rem}.case-list legend{background:var(--paper);border-radius:.3rem;font-weight:500;line-height:1.4}.case-list .vote-options label{min-width:7rem;justify-content:center}
+@media(max-width:500px){.army-counts div{grid-template-columns:1fr auto}.army-counts div>span{grid-row:2;grid-column:1/-1}}
+</style><style>.society fieldset{margin:.55rem 0}.society .vote-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.society .vote-options label{font-size:.93rem;align-items:flex-start}.kicker{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.6rem}.sources{font-size:.9rem}#large-image.big{max-width:none;max-height:none;width:1400px}.cartoon-pair img{max-height:30rem;width:100%;object-fit:contain}.term{scroll-margin:5rem}@media(max-width:700px){.society .vote-options{grid-template-columns:1fr}}</style></head>
+<body><header class="mast"><p>U.S. History · World War I · Day 5</p><h1>Can a government defend democracy abroad while limiting dissent at home?</h1></header><main>
+<section id="gate"><div><h2>The Treaty of Versailles</h2><p><strong>History</strong> · I can explain how the treaty sought security and why it created resentment and challenges for Germany’s new democracy.</p><p><strong>Historical literacy</strong> · I can compare two sources, explain what they support, and identify evidence needed to judge their consequences.</p><p>Five society choices · Motivations · Two short notes · Four history checks</p><label for="alias">Student alias</label><p>Use your usual class alias with at least two letters and two numbers. Do not use your name or school ID.</p><input id="alias" maxlength="20" autocomplete="off" spellcheck="false"> <button id="begin" type="button">Start or resume</button><p id="gateStatus" role="status"></p></div><div><h3>Did the peace settlement make another war less likely—or more likely?</h3><p>Who decides? Who benefits? Who pays the costs?</p><p>The fighting stopped in 1918. The choices about peace were still ahead.</p></div></section>
+<div id="work" hidden><div class="savebar"><strong id="student"></strong><span id="grade"></span><progress id="progress" max="100" aria-label="Assignment completion"></progress><div class="tools"></div><div class="save-status"><span id="localStatus" role="status"></span><span id="cloudStatus" role="status"></span></div></div>
+<nav class="lesson-tabs" aria-label="Lesson sections"><button data-section="opening">Thinking Is Fun!</button><button data-section="terms">The settlement</button><button data-section="aftermath">A fragile democracy</button><button data-section="warning">Dyson’s warning</button><button data-section="compare">Two warnings</button><button data-section="closing">Closing check</button></nav>
+<section id="opening" class="lesson-panel" hidden><div class="kicker">01 / 06 · Five minutes</div><h2>Thinking Is Fun! · Design a society</h2><p>You get to help design a society before joining it. You do not know whether you will be rich or poor, healthy or sick, or what abilities or family circumstances you will have. What rules would you accept, whatever position you receive?</p><p>Click one choice in each category. These simplified choices involve trade-offs. There are no scored answers here.</p><div class="society"><div id="societyEducation"></div><div id="societyHealth"></div><div id="societyTaxes"></div><div id="societyNeeds"></div><div id="societyPower"></div></div><div id="societyMotivations"></div><div data-writing="societyJustification"></div>
+<p>💬 Share one choice and your reason with a partner.</p><details><summary>Reveal the idea after choosing</summary><p>Philosopher John Rawls called this kind of reasoning a <strong>veil of ignorance</strong>: choose principles without knowing your own position. Our classroom version simplifies his thought experiment.</p><p>Would you change a rule if you knew you would be wealthy and powerful?</p></details><div class="callout"><h3>From society rules to peace rules</h3><p>You designed rules without knowing your position. At Versailles, negotiators knew which countries they represented and which countries had won. How might that shape their decisions?</p><p>After a destructive war, should peace depend more on weakening the defeated country or rebuilding cooperation? Keep this question in mind.</p></div><button class="continue" data-next="terms">Continue →</button></section>
+<section id="terms" class="lesson-panel" hidden><div class="kicker">02 / 06 · Eight minutes</div><h2>What kind of security did the treaty create?</h2><div class="callout"><p>In 1917 Wilson declared, <strong>“The world must be made safe for democracy.”</strong> Would the peace fulfill that promise?</p></div><p>The armistice stopped fighting on the Western Front in November 1918. The Treaty of Versailles was signed on June 28, 1919. Wilson wanted international cooperation; France’s Georges Clemenceau wanted protection after devastating attacks. Britain’s David Lloyd George also sought security and compensation. Their goals overlapped, but they disagreed about how to achieve them.</p><p>Germany was excluded from negotiating the treaty’s main terms. Its representatives could submit objections, but faced pressure to accept the settlement.</p><figure class=""><button class="image-button" type="button" data-image="assets/territorial-map.png" data-caption="German territorial changes · classroom map from the supplied DBQ; simplified European boundaries."><img src="assets/territorial-map.png" alt="Map showing Germany’s prewar border, territorial losses including Alsace-Lorraine and land transferred to Poland, and the demilitarized Rhineland.">Enlarge image ↗</button><figcaption>German territorial changes · classroom map from the supplied DBQ; simplified European boundaries.</figcaption></figure><div class="columns two"><article><h3>1 · Territory</h3><p>Germany lost territory, including Alsace-Lorraine to France and land to Poland. East Prussia remained German but was separated from the rest of Germany. Germany also lost its overseas colonies. Danzig became a Free City under League protection.</p></article><article><h3>2 · Military limits</h3><p>The army was limited to 100,000 men. Conscription, tanks, military aircraft and submarines were prohibited. The Rhineland was demilitarized: Germany could not station troops there.</p><p class="small">Article 160 · original excerpt; omissions marked</p><blockquote>… the total number of effectives in the Army … must not exceed one hundred thousand men, including officers. … The Army shall be devoted exclusively to the maintenance of order within the territory and to the control of the frontiers.</blockquote></article><article><h3>3 · Reparations</h3><p>Reparations are payments for wartime damage. France and Belgium had suffered enormous destruction. The treaty required compensation; a commission set the total in 1921.</p><p class="small">Article 232 · original excerpt; omissions marked</p><blockquote>… Germany undertakes, that she will make compensation for all damage done to the civilian population of the Allied and Associated Powers and to their property during the period of the belligerency …</blockquote></article><article><h3>4 · Responsibility for damage</h3><p class="small">Article 231 · original excerpt</p><blockquote>The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.</blockquote><p>This established a basis for reparations. Many Germans understood it as national humiliation. It names Germany <em>and its allies</em>; it does not say Germany alone was responsible for every cause of the war.</p></article></div><p>💬 Choose one provision. How could an Allied leader defend it? Why might a German citizen object?</p><div id="p1"></div><button class="continue" data-next="aftermath">Continue →</button></section>
+<section id="aftermath" class="lesson-panel" hidden><div class="kicker">03 / 06 · Six minutes</div><h2>A democracy inherits defeat</h2><p>The Kaiser’s monarchy collapsed in 1918. Germany’s new democracy, the <strong>Weimar Republic</strong>, inherited defeat, war debts, political violence and the peace terms. Its opponents blamed democratic leaders for accepting the treaty, even though they had not begun the war.</p><p>Nationalists spread the false claim that Germany’s army had been betrayed at home. This “stab-in-the-back” myth attacked democratic leaders and scapegoated Jews and others. Germany had suffered military defeat; the myth distorted what happened.</p><ol class="timeline"><li><strong>1919 · An unpopular settlement</strong> Territorial losses, restrictions and reparations fueled resentment. That resentment did not automatically produce Nazi rule.</li><li><strong>1923 · Hyperinflation</strong> Prices rose extremely quickly and savings lost value. Wartime financing and budget problems already mattered. After reparations disputes, French and Belgian troops occupied the Ruhr. Germany supported passive resistance and printed money to meet expenses, worsening the crisis.</li><li><strong>1924–28 · Partial recovery</strong> Currency stabilization, revised payment arrangements and foreign loans helped the economy recover. The Nazi Party received only 2.6% of the national parliamentary vote in 1928.</li><li><strong>After 1929 · A different crisis</strong> The Great Depression brought collapsing credit and mass unemployment. Nazi support grew sharply. Hitler exploited resentment toward Versailles alongside fear, propaganda and antisemitism. Political violence and leaders’ decisions also shaped his rise; conservative leaders helped secure his appointment as chancellor in 1933.</li></ol><div class="callout"><p><strong>Keep the crises separate.</strong> The 1923 inflation crisis was not the Great Depression. Recovery between them shows why the outcome was not inevitable. Later choices about aggression and how other countries responded also mattered to the outbreak of WWII.</p></div><p>💬 Why was it politically useful for Hitler to connect people’s current problems to Versailles?</p><button class="continue" data-next="warning">Continue →</button></section>
+<section id="warning" class="lesson-panel" hidden><div class="kicker">04 / 06 · Five minutes · Teacher model</div><h2>What did Dyson fear in 1919?</h2><figure class=""><button class="image-button" type="button" data-image="assets/dyson.webp" data-caption="Will Dyson · Peace and Future Cannon Fodder · Daily Herald, London, May 1919. Published before the treaty was signed."><img src="assets/dyson.webp" alt="Peacemakers walk past a crying child labeled 1940 Class beside a pillar. Clemenceau says he hears a child weeping.">Enlarge image ↗</button><figcaption>Will Dyson · Peace and Future Cannon Fodder · Daily Herald, London, May 1919. Published before the treaty was signed.</figcaption></figure><p><strong>Cannon fodder</strong> describes soldiers treated as expendable—as if their lives were merely material consumed by weapons. <strong>“1940 Class”</strong> identifies a future military-service cohort: children who could become soldiers around 1940.</p><p>“The Tiger” was a nickname for Clemenceau. The caption reads: <strong>The Tiger: “Curious! I seem to hear a child weeping!”</strong></p><p>💬 Which detail connects the peace terms to the next generation?</p><details><summary>Reveal the teacher’s model</summary><p><strong>A narrow claim:</strong> Dyson feared the proposed settlement would expose another generation to war. The child’s label and the title support that reading.</p><p><strong>A limit:</strong> The cartoon records Dyson’s argument. It cannot prove that another war was inevitable, tell us how widely people agreed, or establish all the causes of WWII. “1940 Class” is not an exact prediction of the war’s starting year.</p></details><button class="continue" data-next="compare">Continue →</button></section>
+<section id="compare" class="lesson-panel" hidden><div class="kicker">05 / 06 · Five minutes · Independent comparison</div><h2>Two different warnings about peace</h2><div class="columns two cartoon-pair"><article><h3>A · The organization</h3><figure class=""><button class="image-button" type="button" data-image="assets/bridge.webp" data-caption="Leonard Raven-Hill · The Gap in the Bridge · Punch, December 1919."><img src="assets/bridge.webp" alt="A League bridge has a gap. Uncle Sam rests beside its missing keystone labeled USA.">Enlarge image ↗</button><figcaption>Leonard Raven-Hill · The Gap in the Bridge · Punch, December 1919.</figcaption></figure></article><article><h3>B · The settlement</h3><figure class=""><button class="image-button" type="button" data-image="assets/dyson.webp" data-caption="Will Dyson · Peace and Future Cannon Fodder · May 1919."><img src="assets/dyson.webp" alt="Peacemakers pass a crying child labeled 1940 Class.">Enlarge image ↗</button><figcaption>Will Dyson · Peace and Future Cannon Fodder · May 1919.</figcaption></figure></article></div><p>The U.S. never joined the League. The League also depended on members to cooperate and provide enforcement. Many major decisions required unanimity. National interests and willingness to act mattered, as well as membership. Whether U.S. participation would have prevented war remains a counterfactual question.</p><p>Answer independently before discussing. Compare what the artists argue, not what we now know happened.</p><div id="p2"></div><div data-writing="evidenceNeeded"></div><button class="continue" data-next="closing">Continue →</button></section>
+<section id="closing" class="lesson-panel" hidden><div class="kicker">06 / 06 · Six minutes · Work alone</div><h2>Two independent checks</h2><p>Use the evidence below. Submit each answer once. Your score and explanations appear after both answers are submitted.</p><article><h3>Source A · Treaty of Versailles, Article 160, 1919</h3><blockquote>… the total number of effectives in the Army … must not exceed one hundred thousand men, including officers.</blockquote><h3>Source B · Adolf Hitler, Mein Kampf, Volume I, first published 1925</h3><p>Hitler wrote this while building an extremist movement, before becoming Germany’s leader. He advocated reversing the settlement through force. This is evidence of his message, not a neutral account of German opinion.</p><blockquote>No nation can remove this hand from its throat except by the sword.</blockquote><p class="small">English translation as reproduced in the supplied DBQ; “this hand” refers to the Versailles settlement.</p><div id="c0"></div></article><article><h3>A chronology to test explanations</h3><ul><li><strong>1919:</strong> Germany accepts the Versailles settlement.</li><li><strong>1923:</strong> Hyperinflation peaks.</li><li><strong>1924–28:</strong> Partial economic recovery; Nazis win 2.6% of the parliamentary vote in 1928.</li><li><strong>After 1929:</strong> Depression and mass unemployment; Nazi electoral support grows.</li><li><strong>1933:</strong> Hitler is appointed chancellor following political negotiations.</li></ul><div id="c1"></div></article><p id="quiz-status" role="status"></p><div id="quiz-feedback"></div><div class="callout"><p>Return to the question: did the peace settlement fulfill Wilson’s promise? Separate its goals, its risks, and the later decisions that shaped its consequences.</p></div><h3>Finish and submit</h3><p>Check your completion grade. Download Assignment PDF, open it to check your alias and answers, then attach it in Google Classroom. If the regular download fails, use Emergency PDF and choose Save as PDF.</p><div class="tools"></div><details class="sources"><summary>Sources and image credits</summary><p>Original treaty language: <a href="https://avalon.law.yale.edu/imt/partv.asp" target="_blank" rel="noopener">Article 160</a> and <a href="https://avalon.law.yale.edu/imt/partviii.asp" target="_blank" rel="noopener">Articles 231–233</a>. Ellipses indicate omissions.</p><p>Context: <a href="https://history.state.gov/milestones/1921-1936/dawes" target="_blank" rel="noopener">U.S. Office of the Historian: reparations and recovery</a>; <a href="https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic" target="_blank" rel="noopener">USHMM: Weimar Republic</a>; <a href="https://encyclopedia.ushmm.org/content/en/article/the-nazi-party-1" target="_blank" rel="noopener">USHMM: Nazi Party</a>; <a href="https://www.ungeneva.org/en/about/league-of-nations/covenant" target="_blank" rel="noopener">League Covenant, Articles 5 and 16</a>.</p><p>Dyson image supplied by teacher; <a href="https://digital-classroom.nma.gov.au/images/peace-and-future-cannon-fodder-cartoon-will-dyson-may-1919" target="_blank" rel="noopener">National Museum of Australia source record</a>. Bridge image reused from Day 4. Map and Hitler translation drawn from the teacher-supplied Treaty of Versailles DBQ. Society choices are a classroom simplification inspired by John Rawls.</p></details></section></div></main>
+<dialog id="image-viewer" aria-labelledby="image-caption"><button type="button" id="close-image">Close image</button> <button id="zoom" type="button">Zoom in</button><figure><img id="large-image" alt=""><figcaption id="image-caption"></figcaption></figure></dialog>
+<script>
+const CLOUD_URL='https://script.google.com/macros/s/AKfycbx0lKHvkc6oN61BLcAwhiAu7WO9hoECN7qL99wBjEsjlVV3V-ueuM6DlifnZ1x7YDNJ/exec';
+const LESSON='wwi_day5_versailles';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const terms={"society": "A community with shared institutions and rules.", "abilities": "Things a person can do or learn to do.", "circumstances": "Conditions affecting someone’s life.", "trade-offs": "Giving up one benefit to gain another.", "motivation": "The reason behind a choice.", "self-interest": "Concern for your own well-being.", "equality": "Being equal in a specified way, such as rights or resources.", "fairness": "Treating people justly; people disagree about what this requires.", "veil of ignorance": "Choosing principles without knowing your own social position.", "principles": "Basic rules or beliefs used to guide decisions.", "funding": "Money provided for a purpose.", "income": "Money received from work or other sources.", "insurance": "A system for sharing the cost of specified risks.", "comprehensive": "Covering a wide range of needs.", "representatives": "People chosen to make decisions for others.", "majority": "More than half.", "minimum": "The lowest allowed amount.", "public services": "Services paid for or provided by government.", "exceptions": "Cases in which a general rule does not apply.", "individual": "A single person.", "contribution": "Something a person gives or does to help.", "priority": "Something considered especially important.", "armistice": "An agreement to stop fighting.", "Western Front": "The main WWI battle zone in France and Belgium.", "settlement": "An agreement intended to resolve a conflict.", "security": "Protection against threats or attack.", "democracy": "Government in which people exercise political power through participation and representation.", "dissent": "Disagreement with official decisions or widely held views.", "abroad": "In other countries.", "negotiating": "Discussing terms to reach an agreement.", "negotiators": "People trying to reach an agreement.", "objections": "Statements of disagreement.", "compensation": "Payment intended to make up for damage or loss.", "reparations": "Payments required from a defeated country for wartime damage.", "territory": "Land controlled by a state.", "territorial": "Relating to land and borders.", "provision": "A specific rule in a law or agreement.", "prohibited": "Forbidden.", "conscription": "Required military service; the draft.", "demilitarized": "Made free of military forces and defenses.", "Rhineland": "German region along the Rhine near France and Belgium.", "Ruhr": "A major German industrial region.", "frontiers": "Borders.", "effectives": "Military personnel available for service.", "maintenance of order": "Keeping public peace and enforcing laws.", "undertakes": "Formally promises to do something.", "civilian": "A person who is not serving in the armed forces.", "belligerency": "The condition of being at war.", "nationals": "People who belong to a country.", "aggression": "An attack or hostile action against another country.", "humiliation": "A deep feeling of disgrace or loss of respect.", "resentment": "Anger over being treated unfairly.", "consequences": "Results of actions or events.", "commission": "A group appointed to carry out a task.", "Weimar Republic": "Germany’s democratic republic between 1918–19 and 1933.", "Kaiser": "The title of Germany’s emperor.", "monarchy": "Government headed by a king, queen or emperor.", "inherited": "Received from an earlier person or government.", "opponents": "People who disagree with or work against something.", "nationalists": "People who place strong emphasis on their nation’s identity and interests.", "scapegoated": "Unfairly blamed a person or group for wider problems.", "betrayed": "Acted against someone who trusted you.", "myth": "A widely repeated story that is not supported by the facts.", "hyperinflation": "Extremely rapid increases in prices that destroy a currency’s purchasing power.", "inflation": "A rise in prices over time.", "financing": "Obtaining money to pay expenses.", "budget": "A plan of income and spending.", "passive resistance": "Refusing to cooperate without using armed force.", "stabilization": "Making something steadier after a crisis.", "credit": "Borrowed money or the ability to borrow.", "Great Depression": "The severe worldwide economic crisis beginning in 1929.", "unemployment": "Being without paid work while seeking it.", "propaganda": "Messages designed to shape beliefs and actions.", "antisemitism": "Prejudice, hatred or discrimination against Jews.", "chancellor": "The head of Germany’s government.", "inevitable": "Certain to happen; unable to be avoided.", "electoral": "Relating to elections.", "parliamentary": "Relating to an elected lawmaking body.", "exploited": "Used something to gain an advantage.", "extremist": "Advocating radical changes, often rejecting democratic limits.", "cannon fodder": "Soldiers treated as expendable material for war.", "expendable": "Treated as something that can be used up or sacrificed.", "cohort": "A group of people from a similar age or service year.", "interpretation": "An explanation of what evidence means.", "evidence": "Information used to support or challenge a claim.", "claim": "A statement that needs support from evidence.", "establish": "Show with adequate evidence.", "corroboration": "Comparing evidence from sources to see what they support together.", "limits": "What the available evidence cannot establish.", "collective security": "Countries cooperating to protect one another from aggression.", "keystone": "The central top stone holding a stone arch together.", "enforcement": "Actions taken to make a rule or agreement effective.", "unanimity": "Agreement by all those whose approval is required.", "counterfactual": "A question about what might have happened under different conditions.", "neutral": "Not supporting one side in a disagreement.", "restrictions": "Limits or rules on what may be done.", "advocated": "Argued in favor of something.", "chronology": "Events arranged in time order.", "subsequent": "Coming later.", "regardless": "Without being affected by something.", "universal": "Applying to everyone.", "regime": "A governing system or administration.", "treaty": "A formal agreement between countries."};
+const re=new RegExp('\\b('+Object.keys(terms).sort((a,b)=>b.length-a.length).join('|')+')\\b','gi');
+function gloss(s){
+ return s.split(re).map((piece,i)=>i%2
+  ? '<span class="term" tabindex="0" data-definition="'+esc(terms[piece.toLowerCase()])+'">'+esc(piece)+'</span>'
+  : esc(piece)).join('');
+}
+for(const root of document.querySelectorAll('.lesson-panel p, .lesson-panel li, .lesson-panel figcaption, .lesson-panel blockquote, .lesson-panel h2, .lesson-panel h3')){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+ const nodes=[];
+ while(walker.nextNode())nodes.push(walker.currentNode);
+ for(const node of nodes){
+  if(node.parentElement.closest('.term'))continue;
+  const template=document.createElement('template');
+  template.innerHTML=gloss(node.textContent);
+  node.replaceWith(template.content);
+ }
+}
+const definitionTip=document.createElement('div');
+definitionTip.id='definition-tip';
+definitionTip.setAttribute('role','tooltip');
+definitionTip.hidden=true;
+document.body.append(definitionTip);
+let activeTerm;
+function hideDefinition(){
+ if(activeTerm)activeTerm.removeAttribute('aria-describedby');
+ activeTerm=null;
+ definitionTip.hidden=true;
+}
+function showDefinition(term){
+ if(!term)return;
+ hideDefinition();
+ activeTerm=term;
+ term.setAttribute('aria-describedby',definitionTip.id);
+ definitionTip.textContent=term.dataset.definition;
+ definitionTip.hidden=false;
+ const rect=term.getBoundingClientRect();
+ const left=Math.max(8,Math.min(rect.left,window.innerWidth-definitionTip.offsetWidth-8));
+ const above=rect.top-definitionTip.offsetHeight-7;
+ definitionTip.style.left=left+'px';
+ definitionTip.style.top=(above>=8?above:rect.bottom+7)+'px';
+}
+document.addEventListener('pointerover',e=>{
+ if(e.pointerType==='mouse')showDefinition(e.target.closest('.term'));
+});
+document.addEventListener('pointerout',e=>{
+ if(e.pointerType==='mouse'&&e.target.closest('.term')===activeTerm&&document.activeElement!==activeTerm)hideDefinition();
+});
+document.addEventListener('focusin',e=>showDefinition(e.target.closest('.term')));
+document.addEventListener('focusout',e=>{if(e.target===activeTerm)hideDefinition();});
+document.addEventListener('click',e=>{const term=e.target.closest('.term');if(term)showDefinition(term);else hideDefinition();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeTerm)hideDefinition();});
+window.addEventListener('scroll',hideDefinition,{capture:true,passive:true});
+window.addEventListener('resize',hideDefinition);
+const writings={"societyJustification": ["Choose one rule. Why would you accept it before knowing your position? Write one or two sentences.", "I chose ___ because, if I ended up ___, this rule would ___.", "My main priority was ___, so I accepted the trade-off of ___."], "evidenceNeeded": ["What additional evidence would help you judge whether either cartoon’s warning was accurate? Write one or two sentences.", "To evaluate ___’s warning, I would examine ___ because ___.", "The cartoons show ___; evidence about ___ would help determine ___."]};
+const votes={"societyEducation": ["1 · Education", "Equal school funding per student.", "More funding for students needing additional support.", "Families choose schools; public funding follows the student."], "societyHealth": ["2 · Health care", "Taxes cover basic care; people can buy additional coverage.", "People buy insurance, with public help for lower earners.", "Taxes cover the same comprehensive care for everyone."], "societyTaxes": ["3 · Income and taxes", "Everyone pays the same percentage of income.", "Higher earners pay a larger percentage for public services.", "Lower taxes; people buy more services themselves."], "societyNeeds": ["4 · Meeting basic needs", "Everyone receives the same basic cash payment.", "Assistance goes to people below a minimum income.", "Assistance requires work or job-seeking, except for those unable to work."], "societyPower": ["5 · Political decisions", "The majority decides through public votes.", "Elected representatives decide, with rights majorities cannot remove.", "Representatives decide; major changes also require public approval."]};
+const motivations=["Protecting myself if I end up struggling","Giving everyone an equal starting chance","Making living conditions more equal","Protecting individual freedom and choice","Rewarding effort and contribution","Helping society function well overall"];
+for(const [id,[title,...options]] of Object.entries(votes))$(id).innerHTML='<fieldset><legend>'+gloss(title)+'</legend><div class="vote-options">'+options.map((o,i)=>'<label><input type="radio" data-field="'+id+'" name="'+id+'" value="v'+i+'">'+gloss(o)+'</label>').join('')+'</div></fieldset>';
+const data=[["Which explanation best connects the treaty’s military limits to competing perspectives?", "The limits protected France while leaving Germany free to decide its army’s size.", "The limits could reassure France while making Germans feel vulnerable and humiliated.", "The limits reassured Germany while requiring France to reduce its army equally.", "The limits could rebuild cooperation while placing both armies under American command.", "B: France could see restrictions as protection against another attack. Germans could see unequal restrictions as humiliation or vulnerability. A provision can have different meanings to different groups."], ["Which claim is best supported by comparing the bridge cartoon with Dyson’s cartoon?", "Both artists traced German resentment to the absence of U.S. forces in Europe.", "Both artists argued that treaty payments would destroy Germany’s democratic government.", "Both artists showed that joining the League would remove the danger of another war.", "Both artists questioned postwar security, emphasizing different dangers to a lasting peace.", "D: The bridge warns about missing participation; Dyson warns about the settlement’s consequences for another generation. Together they document two criticisms. They do not establish inevitable war or the effect U.S. membership would have had."], ["What do Sources A and B together support?", "The treaty limited Germany’s army, and Hitler urged resistance to the settlement through force.", "The treaty limited Germany’s army, and most German voters supported Hitler’s proposed response.", "The treaty limited Germany’s army, and Hitler had already reversed its restrictions when writing.", "The treaty limited Germany’s army, and its restrictions made another European war unavoidable.", "A: The treaty gives a military restriction; Hitler’s words support his advocacy of force against Versailles. Neither source measures national opinion, shows he had reversed the terms, or establishes an inevitable war."], ["Which explanation best fits the chronology?", "The 1923 inflation crisis continued without recovery, carrying the Nazis directly into power.", "The treaty’s unpopularity explains Nazi growth regardless of later economic or political events.", "Treaty grievances persisted, while a later economic crisis and political choices helped Nazi growth.", "The recovery ended treaty resentment, leaving later Nazi growth unrelated to the postwar settlement.", "C: The recovery interrupts a simple path from Versailles to Hitler. The Depression created a new crisis; propaganda, violence and political decisions also mattered. A chronology helps test explanations but cannot by itself measure each cause’s importance."]];
+const quiz=data.map(([prompt,A,B,C,D,feedback],i)=>{const [id,skill,stimulus,key]=[["wwi5_practice_1", "Causation and perspective", "Treaty terms: security and resentment", "B"], ["wwi5_practice_2", "Corroboration and limits", "Dyson and League bridge cartoons", "D"], ["wwi5_close_1", "Corroboration and limits", "Article 160 and Hitler criticism", "A"], ["wwi5_close_2", "Causation and perspective", "1923 inflation, recovery and Depression", "C"]][i];return {id,skill,key,prompt:(i+1)+". "+prompt,options:{A,B,C,D},feedback}});
+const practice=quiz.slice(0,2),closing=quiz.slice(2);
+const optionalNotes=new Set();
+$("societyMotivations").innerHTML="<fieldset><legend>What motivated your choices? Select up to two.</legend>"+motivations.map((m,i)=>'<label><input type="checkbox" data-field="societyMotivations" value="m'+i+'"> '+gloss(m)+'</label>').join("")+"</fieldset>";
+const fields=["societyMotivations",...Object.keys(votes),...Object.keys(writings).filter(id=>!optionalNotes.has(id)),...quiz.map(q=>q.id)];
+function response(id){
+ const [prompt,first,second]=writings[id];
+ return '<label for="answer-'+id+'">'+gloss(prompt)+'</label><textarea id="answer-'+id+'" maxlength="2400" data-field="'+id+'" aria-describedby="frames-'+id+'" rows="'+(id==='provisionalVote'?2:3)+'"></textarea>'+
+ '<p class="frames" id="frames-'+id+'">'+esc(first)+'<br>'+esc(second)+'</p>';
+}
+for(const mount of document.querySelectorAll('[data-writing]'))mount.innerHTML=response(mount.dataset.writing);
+function orderedOptions(q){
+ const choices=['A','B','C','D'];
+ let value=Number(hash({lesson:LESSON,alias,fields:{item:q.id}}));
+ for(let i=choices.length-1;i>0;i--){
+  const j=value%(i+1);
+  [choices[i],choices[j]]=[choices[j],choices[i]];
+  value=Math.floor(value/(i+1));
+ }
+ return choices;
+}
+function renderItem(q){
+ const options=orderedOptions(q).map(k=>'<label><input type="radio" name="'+q.id+'" data-field="'+q.id+'" value="'+k+'"> '+gloss(q.options[k])+'</label>').join('');
+ return '<fieldset id="group-'+q.id+'"><legend>'+gloss(q.prompt)+'</legend>'+options+'</fieldset>'+
+ '<button type="button" id="submit-'+q.id+'">Submit Answer</button><p id="feedback-'+q.id+'" role="status"></p>';
+}
+function renderQuiz(){
+ practice.forEach((q,i)=>$('p'+(i+1)).innerHTML=renderItem(q));
+ closing.forEach((q,i)=>$('c'+i).innerHTML=renderItem(q));
+ for(const q of quiz)$('submit-'+q.id).onclick=()=>{
+  if(state.fields[q.id+'_submitted'])return;
+  if(!state.fields[q.id]){$('feedback-'+q.id).textContent='Choose an answer first.';return}
+  const time=new Date().toISOString();
+  state.fields[q.id+'_submitted']=time;
+  if(closing.includes(q)&&closing.every(item=>state.fields[item.id+'_submitted']))state.fields.quizSubmitted=time;
+  persist();quizDisplay();
+ };
+}
+let alias='',state=null,meta=null,ready=false,blocked=false,busy=false,timer;
+function complete(){
+ const n=fields.filter(id=>id==="societyMotivations" ? Boolean(state.fields[id]?.length) : Object.hasOwn(votes,id) ? Boolean(state.fields[id])
+  : Object.hasOwn(writings,id) ? hasWriting(id) : Boolean(state.fields[id+'_submitted'])).length,p=Math.round(100*n/fields.length);
+ $('progress').value=p;return $('grade').textContent='Completion grade: '+p+'% ('+n+' of '+fields.length+' required responses completed)';
+}
+function quizDisplay(){
+ for(const q of practice){
+  const locked=Boolean(state.fields[q.id+'_submitted']);
+  $('group-'+q.id).disabled=locked;
+  $('submit-'+q.id).disabled=locked;
+  $('feedback-'+q.id).textContent=locked?(state.fields[q.id]===q.key?'Correct. ':'Review. ')+q.feedback:'';
+ }
+ const submitted=Boolean(state.fields.quizSubmitted);
+ for(const q of closing){
+  const locked=submitted||Boolean(state.fields[q.id+'_submitted']);
+  $('group-'+q.id).disabled=locked;
+  $('submit-'+q.id).disabled=locked;
+  if(locked)$('feedback-'+q.id).textContent=submitted?'Included in the closing submission.':'Answer submitted on this device. Finish the remaining closing questions to record the set.';
+ }
+ if(!submitted)return;
+ const correct=closing.filter(q=>state.fields[q.id]===q.key).length;
+ $('quiz-status').textContent='Closing score: '+correct+' of '+closing.length+'.';
+ $('quiz-feedback').innerHTML=closing.map((q,i)=>'<p class="feedback"><strong>'+ (i+1)+'. '+(state.fields[q.id]===q.key?'Correct':'Review')+' · '+esc(q.skill)+'</strong><br>'+esc(q.feedback)+'</p>').join('');
+}
+function persist(){local();complete();if(CLOUD_URL)schedule()}
+const key=()=>LESSON+'_'+alias;
+const canonical=s=>JSON.stringify({lesson:s.lesson,alias:s.alias,fields:s.fields});
+function hash(s){let h=2166136261;const t=canonical(s);for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return String(h>>>0)}
+function local(){
+ try{localStorage.setItem(key(),JSON.stringify({state,meta}));$('localStatus').textContent='Saved on this device';return true}
+ catch{$('localStatus').textContent='Device save unavailable. Download a PDF to keep a copy.';return false}
+}
+function jsonp(){
+ return new Promise((resolve,reject)=>{
+ const script=document.createElement('script'), cb='wwi'+Math.random().toString(36).slice(2);
+ const timeout=setTimeout(()=>done(new Error('Cloud request timed out')),9000);
+ function done(err,data){clearTimeout(timeout);delete window[cb];script.remove();err?reject(err):resolve(data)}
+ window[cb]=r=>r.ok?done(null,r):done(new Error(r.error||'Cloud load failed'));
+ script.onerror=()=>done(new Error('Cannot reach cloud'));
+ script.src=CLOUD_URL+'?'+new URLSearchParams({action:'load',lesson:LESSON,alias,callback:cb,_:Date.now()});
+ document.head.append(script);
+ });
+}
+const status=s=>$('cloudStatus').textContent=s;
+function conflicts(){blocked=true;status('Conflict — device work preserved and cloud copy protected. Download your PDF and tell your teacher.')}
+function matches(remote,snapshot){return remote.found && remote.checksum===hash(snapshot) && canonical(remote.payload)===canonical(snapshot)}
+function schedule(ms=1300){clearTimeout(timer);if(!blocked)timer=setTimeout(push,ms)}
+async function push(){
+ if(!CLOUD_URL||busy||blocked||!state)return;
+ busy=true;
+ try{
+  status('Saving to cloud…');
+  if(!ready){
+   const r=await jsonp();
+   if(!r.found&&meta.revision>0){conflicts();return}
+   if(r.found&&!matches(r,state)&&!(meta.pending&&matches(r,meta.pending.snapshot))&&!(r.serverRevision===meta.revision&&r.checksum===meta.verified)){conflicts();return}
+   if(r.found&&(matches(r,state)||(meta.pending&&matches(r,meta.pending.snapshot)))){meta.revision=r.serverRevision;meta.verified=r.checksum;meta.pending=null;local()}
+   ready=true;
+  }
+  if(!meta.pending&&meta.verified===hash(state)){status('Cloud verified');return}
+  const pending=meta.pending||(meta.pending={snapshot:JSON.parse(canonical(state)),base:meta.revision,id:'wwi-'+Date.now()+'-'+Math.random().toString(36).slice(2)});
+  local();
+  const checksum=hash(pending.snapshot);
+  await fetch(CLOUD_URL,{method:'POST',mode:'no-cors',redirect:'follow',signal:AbortSignal.timeout(14000),headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'save',alias,baseRevision:pending.base,payload:pending.snapshot,checksum,requestId:pending.id})});
+  const r=await jsonp();
+  if(matches(r,pending.snapshot)){
+   meta.revision=r.serverRevision;meta.verified=checksum;meta.pending=null;local();
+   status(hash(state)===checksum?'Cloud verified':'Saved on this device · newer edits pending');
+  }else if(r.serverRevision>pending.base){conflicts()}
+  else throw new Error('Save not verified');
+ }catch{status('Cloud unavailable — keep this device copy or download a PDF. Retrying automatically.')}
+ finally{busy=false;if(!blocked&&(meta.pending||meta.verified!==hash(state)))schedule(meta.pending||!ready?15000:1300)}
+}
+const sectionTabs=Array.from(document.querySelectorAll('.lesson-tabs [data-section]'));
+function showSection(id, moveFocus){
+ if(!sectionTabs.some(tab=>tab.dataset.section===id))return;
+ for(const tab of sectionTabs){
+  const active=tab.dataset.section===id;
+  if(active)tab.setAttribute('aria-current','step');
+  else tab.removeAttribute('aria-current');
+  $(tab.dataset.section).hidden=!active;
+ }
+ if(moveFocus){
+  const heading=$(id).querySelector('h2');
+  heading.tabIndex=-1;
+  heading.focus({preventScroll:true});
+  document.querySelector('.lesson-tabs').scrollIntoView({block:'start'});
+ }
+}
+function hasWriting(id){return Boolean(String(state?.fields[id]||'').trim())}
+for(const tab of sectionTabs)tab.onclick=()=>showSection(tab.dataset.section,true);
+for(const button of document.querySelectorAll('[data-section-jump]'))button.onclick=()=>showSection(button.dataset.sectionJump,true);
+for(const button of document.querySelectorAll('[data-next]')){
+ const panel=button.closest('section'), items=practice.filter((_,i)=>panel.contains($('p'+(i+1))));
+ if(items.length)button.textContent='Submit and Continue →';
+ button.onclick=()=>{
+ for(const q of items)if(!state.fields[q.id+'_submitted']){
+ $('submit-'+q.id).click();if(!state.fields[q.id+'_submitted']){$('group-'+q.id).querySelector('input').focus();return}
+ }
+ showSection(button.dataset.next,true);
+ };
+}
+const viewer=$('image-viewer');
+$('zoom').onclick=()=>{$('zoom').textContent=$('large-image').classList.toggle('big')?'Fit image':'Zoom in'};
+let imageOpener;
+for(const button of document.querySelectorAll('[data-image]'))button.onclick=()=>{
+ imageOpener=button;
+ $('large-image').src=button.dataset.image;
+ $('large-image').alt=button.querySelector('img').alt;
+ $('image-caption').textContent=button.dataset.caption;
+ $('large-image').classList.remove('big');$('zoom').textContent='Zoom in';viewer.showModal();viewer.scrollTop=0;viewer.scrollLeft=0;
+};
+$('close-image').onclick=()=>viewer.close();
+viewer.addEventListener('close',()=>imageOpener?.focus());
+function setupMarks(){
+ document.querySelectorAll('blockquote').forEach((b,i)=>{
+ const storage=key()+'_marks_'+i, orig=b.innerHTML;
+ let ranges=[];try{ranges=JSON.parse(localStorage.getItem(storage)||'[]')}catch{}
+ function paint(){
+ b.innerHTML=orig;
+ const walker=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),nodes=[];
+ while(walker.nextNode())nodes.push(walker.currentNode);
+ let n=0;
+ for(const node of nodes){
+ const str=node.data, frag=document.createDocumentFragment();
+ let run=null,last;
+ for(const char of str){const on=ranges.some(([a,z])=>n>=a&&n<z);if(last!==on){run=on?document.createElement('mark'):document.createTextNode('');frag.append(run);last=on}run.textContent+=char;n+=char.length}
+ node.replaceWith(frag);
+ }}
+ const save=()=>{paint();try{localStorage.setItem(storage,JSON.stringify(ranges))}catch{}};
+ const bar=document.createElement('div');b.after(bar);
+ let selection;
+ document.addEventListener('selectionchange',()=>{const sel=getSelection();if(!sel.rangeCount||sel.isCollapsed)return;
+ const r=sel.getRangeAt(0);if(!b.contains(r.commonAncestorContainer)){selection=null;return}
+ const p=r.cloneRange();p.selectNodeContents(b);p.setEnd(r.startContainer,r.startOffset);const a=p.toString().length;selection=[a,a+r.toString().length]});
+ for(const label of ['Mark selection','Clear marks']){const btn=document.createElement('button');btn.dataset.mark='';btn.textContent=label;btn.onclick=()=>{if(label==='Clear marks')ranges=[];else if(selection)ranges.push(selection);else return alert('Select words in the excerpt above first.');selection=null;save()};bar.append(btn)}
+ paint();
+ });
+}
+async function begin(){
+ alias=$('alias').value.trim().toUpperCase();
+ if(!/^(?=(?:.*[A-Z]){2})(?=(?:.*[0-9]){2})[A-Z0-9]{4,20}$/.test(alias)){$('gateStatus').textContent='Use 2 or more letters and 2 or more numbers.';return}
+ $('begin').disabled=true;$('alias').disabled=true;$('gateStatus').textContent='Checking saved work…';
+ let prior;try{prior=JSON.parse(localStorage.getItem(key()))}catch{}
+ state=prior?.state||{lesson:LESSON,alias,fields:{}};
+ meta=prior?.meta||{revision:0,verified:'',pending:null};
+ if(CLOUD_URL)try{
+  const r=await jsonp();ready=true;
+  if(r.found){
+   if(!prior||matches(r,state)){state=prior?state:r.payload;meta={revision:r.serverRevision,verified:r.checksum,pending:null}}
+   else if(meta.pending&&matches(r,meta.pending.snapshot)){meta={revision:r.serverRevision,verified:r.checksum,pending:null}}
+   else if(!(r.serverRevision===meta.revision&&r.checksum===meta.verified)) conflicts();
+  }else if(meta.revision>0) conflicts();
+  if(!blocked)status(meta.verified===hash(state)?'Cloud verified':'Cloud ready');
+ }catch{status('Cloud unavailable — working from this device.');}
+ else status('Review build · work saves on this device.');
+ $('student').textContent='Student alias: '+alias;
+ renderQuiz();
+ document.querySelectorAll('textarea[data-field]').forEach(el=>{el.value=state.fields[el.dataset.field]||''});
+ document.querySelectorAll('input[type=radio][data-field]').forEach(el=>{el.checked=state.fields[el.dataset.field]===el.value});
+ document.querySelectorAll('input[type=checkbox][data-field]').forEach(el=>{el.checked=(state.fields[el.dataset.field]||[]).includes(el.value)});
+ for(const id of optionalNotes)if(hasWriting(id))$('answer-'+id).closest('details').open=true;
+ quizDisplay();complete();local();$('gate').hidden=true;$('work').hidden=false;
+ setupMarks();showSection('opening',true);
+ if(CLOUD_URL&&prior&&!blocked&&hash(state)!==meta.verified)schedule();
+}
+
+$('begin').onclick=begin;
+$('alias').onkeydown=e=>{if(e.key==='Enter'&&!$('begin').disabled)begin()};
+document.addEventListener('input',e=>{
+ const id=e.target.dataset.field;
+ if(!id||!state||state.fields[id+'_submitted']||(state.fields.quizSubmitted&&closing.some(q=>q.id===id)))return;
+ if(e.target.type==='checkbox'){
+  const selected=[...document.querySelectorAll('input[type=checkbox][data-field="'+id+'"]:checked')].map(el=>el.value);
+  if(selected.length>2){e.target.checked=false;return}
+  state.fields[id]=selected;
+ }else state.fields[id]=e.target.value;
+ persist();
+});
+window.addEventListener('online',()=>{if(state&&CLOUD_URL)schedule(0)});
+const references='Sources: Treaty of Versailles (1919), Articles 160, 231–233; Dyson, Peace and Future Cannon Fodder (May 1919); Raven-Hill, The Gap in the Bridge (December 1919); Hitler, Mein Kampf Vol. I (1925), teacher-supplied translation; supplied DBQ map; U.S. Office of the Historian on reparations; USHMM on Weimar and the Nazi Party; League Covenant, Articles 5 and 16. Source links appear in the assignment.';
+function exportRows(){
+ const rows=Object.entries(votes).map(([id,[title,...options]])=>[title,options[Number((state.fields[id]||'v-1').slice(1))]||'(blank)']);
+ rows.push(["Motivations",(state.fields.societyMotivations||[]).map(v=>motivations[Number(v.slice(1))]).join("; ")||"(blank)"]);
+ for(const [id,[prompt]] of Object.entries(writings)){
+  if(!optionalNotes.has(id)||hasWriting(id))rows.push([(optionalNotes.has(id)?'Optional note · ':'')+prompt,state.fields[id]||'(blank)']);
+ }
+ for(const [index,q] of quiz.entries()){
+  const response=q.options[state.fields[q.id]];
+  rows.push([q.prompt,response?(state.fields[q.id+'_submitted']?'':'Selected, not submitted: ')+response:'(blank)']);
+ }
+ rows.push(['Two-question closing check',state.fields.quizSubmitted?'Submitted':'Not yet submitted']);
+ return rows;
+}
+const pdfReminder=document.createElement('dialog');
+pdfReminder.setAttribute('aria-labelledby','pdf-reminder-title');
+pdfReminder.style.width='min(90vw, 36rem)';
+document.body.append(pdfReminder);
+function checkQuizBeforePdf(download, opener){
+ if(!state)return;
+ const missing=new Map();
+ for(const q of quiz){
+  const isPractice=practice.includes(q);
+  const submitted=Boolean(state.fields[q.id+'_submitted']||(!isPractice&&state.fields.quizSubmitted));
+  if(submitted)continue;
+  const sectionId=$('group-'+q.id).closest('.lesson-panel').id;
+  if(!missing.has(sectionId))missing.set(sectionId,[]);
+  missing.get(sectionId).push(q);
+ }
+ if(!missing.size){download();return;}
+ const heading=document.createElement('h2');
+ heading.id='pdf-reminder-title';
+ heading.textContent='Quiz answers still to submit';
+ const message=document.createElement('p');
+ const count=Array.from(missing.values()).reduce((total,questions)=>total+questions.length,0);
+ message.textContent=(quiz.length-count)+' of '+quiz.length+' quiz answers submitted. Choose a tab below to finish.';
+ const list=document.createElement('ul');
+ for(const [id,questions] of missing){
+  const item=document.createElement('li');
+  const jump=document.createElement('button');
+  jump.type='button';
+  const tab=sectionTabs.find(tab=>tab.dataset.section===id);
+  jump.textContent=tab.textContent+' · '+questions.length+' to submit';
+  jump.onclick=()=>{
+   pdfReminder.close();
+   showSection(id,true);
+   $('group-'+questions[0].id).querySelector('input').focus();
+  };
+  item.append(jump);
+  list.append(item);
+ }
+ /* Partial work remains available through Emergency PDF. */
+
+ const cancel=document.createElement('button');
+ cancel.type='button';
+ cancel.textContent='Cancel';
+ cancel.onclick=()=>{pdfReminder.close();opener.focus();};
+ pdfReminder.replaceChildren(heading,message,list,cancel);
+ pdfReminder.showModal();
+}
+function assignmentPdf(){
+ local();
+ if(!window.jspdf){alert('Assignment PDF unavailable. Use Emergency PDF.');return}
+ const doc=new window.jspdf.jsPDF({unit:'mm',format:'a4'});let y=19;
+ function write(s,size=11,bold=false){
+  doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);
+  for(const paragraph of String(s).split(/\r?\n/))for(const line of doc.splitTextToSize(paragraph||' ',178)){
+   if(y>278){doc.addPage();y=18}
+   doc.text(line,16,y);y+=size*.48;
+  }
+ }
+ write('WWI Day 5 · The Treaty of Versailles',16,true);
+ write('Student alias: '+alias,12,true);write(complete(),12,true);y+=6;
+ for(const [label,answer] of exportRows()){if(y>264){doc.addPage();y=18}write(label,11,true);write(answer);y+=4}
+ write(references,9);doc.save('WWI-Day-5-'+alias+'.pdf');
+}
+function emergency(){
+ local();const w=window.open('','_blank');if(!w){alert('Allow pop-ups to use Emergency PDF.');return}
+ w.document.write('<!doctype html><meta charset="utf-8"><title>WWI Day 5 PDF</title><style>body{font:12pt/1.45 system-ui;margin:1.2cm}p{white-space:pre-wrap;overflow-wrap:anywhere}h2{font-size:12pt;break-after:avoid}</style><h1>WWI Day 5 · The Treaty of Versailles</h1><strong>Student alias: '+esc(alias)+'<br>'+esc(complete())+'</strong>'+exportRows().map(([l,a])=>'<h2>'+esc(l)+'</h2><p>'+esc(a)+'</p>').join('')+'<p>'+esc(references)+'</p>');
+ w.document.close();w.focus();w.print();
+}
+for(const bar of document.querySelectorAll('.tools'))for(const [label,fn] of [['Save now',()=>{local();if(CLOUD_URL&&!blocked){clearTimeout(timer);push()}}],['Download Assignment PDF',assignmentPdf],['Emergency PDF',emergency]]){
+ const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn===assignmentPdf?()=>checkQuizBeforePdf(fn,button):fn;bar.append(button);
+}
+
+</script></body></html>
