@@ -12,7 +12,7 @@
 
 | Minutes | Teaching moves |
 |---|---|
-| 0–5 | Thinking Is Fun! Five society choices, up to two motivations, one short justification. Brief partner sharing. Reveal Rawls. Use the peace question as the transition. |
+| 0–5 | Thinking Is Fun! Assign A/B using the day of the month of birth (odd/even). Students select their assigned role and vote on one health-care rule. Tally each group separately; compare percentages, without assuming a difference. Reveal Rawls’s veil question and the ME illustration, then discuss orally. No written opening response or second recorded vote. Use the Versailles question as the transition. |
 | 5–13 | Guide the territorial map and four treaty terms. Explain French security and compensation concerns alongside German resentment. Use short original excerpts selectively; do not require students to read every source aloud. Independent Q1. |
 | 13–19 | Explain Weimar’s inherited problems. Distinguish 1923 hyperinflation, partial recovery, and Depression after 1929. Nazi propaganda, violence, and political decisions also mattered. One brief partner exchange. |
 | 19–24 | Dyson: locate the child and explain cannon fodder, 1940 Class, and the Tiger. Model a narrow claim and a limit. The cartoon predates signing. |
@@ -26,7 +26,7 @@
 
 ## Accountability
 
-Five society choices + one motivation selection (up to two reasons) + two written responses + four submitted multiple-choice answers = **12 required response groups**. Completion grade measures completion, not accuracy. Society choices and motivations are unscored. History checks: 2 embedded and 2 closing. Canonical keys remain B, D, A, C; visual option order is shuffled by alias/item.
+Assigned A/B role + one health-care vote + one historical written response + four submitted multiple-choice answers = **7 required response groups**. Completion grade measures completion, not accuracy. The opening role and vote are unscored; Rawls’s final question is discussion only. No exact birthday is collected. History checks: 2 embedded and 2 closing. Canonical keys remain B, D, A, C; visual option order is shuffled by alias/item.
 
 | Item | Skill | Evidence | Canonical key |
 |---|---|---|---|
@@ -48,8 +48,9 @@ Save detailed Nazi ideology, appointment mechanics, appeasement, rearmament and 
 - Exact supplied endpoint is embedded in `index.html`.
 - Run `refreshDay5Report` in Apps Script to refresh `WWI_DAY5_REPORT`: assignment, skill, embedded/closing, question and A–D answer distributions. Existing dashboard code is not modified by this build; its selector may need a separate Day 5 addition.
 - Saves use the Day 4 snapshot/checksum/revision/request-ID contract, JSONP load and read-after-write verification. No shared secret, names or school IDs.
-- Five society fields: `societyEducation`, `societyHealth`, `societyTaxes`, `societyNeeds`, `societyPower`; values `v0`–`v2`.
-- `societyMotivations` is an array of up to two `m0`–`m5` values. Writing fields: `societyJustification`, `evidenceNeeded`. Each history item also has its `_submitted` timestamp; `quizSubmitted` marks the complete closing set.
+- Opening fields: `assignedPerson` (`v0` = A/odd day; `v1` = B/even day) and `positionVote` (`v0` = higher taxes/guaranteed care; `v1` = lower taxes/personal costs). Formal Rawls question is oral discussion only; no written explanation or second vote.
+- Historical writing field: `evidenceNeeded`. Each history item also has its `_submitted` timestamp; `quizSubmitted` marks the complete closing set. Earlier-version society choices and writing, if present in saved work, remain in the snapshot and are included in PDF exports but do not count toward current completion.
 - Source transcriptions are selectable and have local highlighting controls. Images enlarge without clearing answers. The local jsPDF 2.5.2 copy retains its license header. Emergency PDF uses a separate browser print window.
 
 See VERIFICATION.md for completed checks and checks still requiring the school device/network.
+
