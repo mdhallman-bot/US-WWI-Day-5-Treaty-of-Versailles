@@ -5,6 +5,8 @@
 - Read the project Classroom HTML Save/PDF Standard v1.2.
 - Reused Day 4 saving, recovery, request-ID, checksum, revision-conflict, submitted-answer-lock and PDF routines; adapted lesson fields, counts, sources and namespace.
 - Exact teacher-supplied endpoint responds `ok:true` for an unused test alias.
+- Live deployed Apps Script test with throwaway alias `QA551214`: full snapshot saved and restored exactly (including arrays, long writing and four submitted checks); duplicate request acknowledged without a new revision; stale request rejected with conflict. No real student records read.
+- Committed repository tree checked: all required assets present; exact Web App URL and namespace verified from committed index.html.
 - DOM simulation: alias-first gate; 12 required response groups; five society selections; array-valued motivation limit; both writing fields; all four question submissions and canonical keys; alias/item option shuffling; 100% completion.
 - Simulated save/readback, new-device restoration of every response type, offline local persistence, recovery/retry, and stale-version conflict preservation.
 - Primary PDF generated and its extracted text checked for alias and completion grade at the top, all answer types, full 1,000+ character responses and two-page pagination. First page visually inspected.
