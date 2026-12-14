@@ -22,3 +22,13 @@
 - Direct teacher confirmation of the Day 5 row/tab in the private spreadsheet. Verification should use only the clearly identified throwaway test alias; no real student records were accessed.
 
 Do not treat simulation as a completed school-device release check. The backend report is a Day 5 report; existing multi-assignment dashboard selector integration has not been changed.
+
+
+## Accountability revision
+
+- Eight historical writing boxes (treaty perspectives; hyperinflation/stability; Hitler and Versailles; Dyson claim/detail and limits; paired-cartoon Know, Infer, Don’t know) plus 2 opening selections and 4 scored checks = 14 required groups.
+- Independent Dyson work has no model-answer reveal; sentence frames provide structure without historical conclusions. Every writing box has two question-specific frames.
+- DOM checks passed for all new fields: complete-state calculation, exact restore, retained legacy responses and offline local persistence. Both export paths include all eight writing fields and full long answers; primary PDF text inspected across six pages with 1,000+ character test responses. Actual school-browser Emergency print remains a teacher check.
+- Source checked: USHMM, Adolf Hitler and the Nazi Rise to Power, 1918–1933. Expanded context distinguishes Nazi electoral support, Hindenburg’s January 30, 1933 appointment and subsequent dictatorship. The 1923 and post-1929 crises remain separate.
+- No backend or scored-item schema change. Existing endpoint, namespace, keys and submission locks retained. The backend stores new writing fields in the existing snapshot contract.
+

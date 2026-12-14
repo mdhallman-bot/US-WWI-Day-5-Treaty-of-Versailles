@@ -13,12 +13,14 @@
 | Minutes | Teaching moves |
 |---|---|
 | 0–5 | Thinking Is Fun! Assign A/B using the day of the month of birth (odd/even). Students select their assigned role and vote on one health-care rule. Tally each group separately; compare percentages, without assuming a difference. Reveal Rawls’s veil question and the ME illustration, then discuss orally. No written opening response or second recorded vote. Use the Versailles question as the transition. |
-| 5–13 | Guide the territorial map and four treaty terms. Explain French security and compensation concerns alongside German resentment. Use short original excerpts selectively; do not require students to read every source aloud. Independent Q1. |
-| 13–19 | Explain Weimar’s inherited problems. Distinguish 1923 hyperinflation, partial recovery, and Depression after 1929. Nazi propaganda, violence, and political decisions also mattered. One brief partner exchange. |
-| 19–24 | Dyson: locate the child and explain cannon fodder, 1940 Class, and the Tiger. Model a narrow claim and a limit. The cartoon predates signing. |
-| 24–29 | Revisit the bridge beside Dyson. Explain member cooperation and unanimity briefly. Students independently submit Q2, then write one or two sentences identifying additional evidence. |
-| 29–35 | Independent Q3–4, using Article 160/Hitler and a chronology. No partner help. |
-| 35–45 | Finish missing responses, check save status, export and inspect the PDF, attach in Classroom and submit. No new material. |
+| 5–12 | Guide the map and four terms. One short response comparing an Allied defense with a German objection; independent Q1. Read excerpts selectively rather than every sentence aloud. |
+| 12–21 | Distinguish hyperinflation, recovery, and Depression. Explain Nazi support, the 1933 appointment, and subsequent destruction of democracy. One sentence on hyperinflation and stability; one on Hitler’s use of Versailles. Use the inflation images as illustrations, not another discussion task. |
+| 21–26 | Identify the Allied negotiators in Dyson. Students independently answer two connected questions: claim/detail, then limits/additional evidence. No model-answer reveal or partner help. |
+| 26–30 | Two cartoons: brief Know, Infer and Don’t know entries, then independent Q2. Use phrases for visible details and one sentence for interpretation/limits. No separate oral debrief. |
+| 30–35 | Independent Q3–4. The longer Hitler excerpt includes a short explanation of prewar borders and its metaphors. |
+| 35–45 | Finish missing responses, check saving, export and inspect PDF, attach and submit. No new instruction. |
+
+**Pacing constraint:** This revision increases written accountability to eight short historical responses. The 35-minute target is tight. Keep each response to one sentence or brief phrases and replace oral sharing with writing. If sources are read and discussed in full, expect 40–45 minutes of instruction; carry unfinished analysis into completion time or the next meeting rather than losing submission time.
 
 **If behind:** Cut oral sharing first. Keep the chronology’s distinction between the two economic crises. Begin closing at minute 29. Protect submission time.
 
@@ -26,7 +28,7 @@
 
 ## Accountability
 
-Assigned A/B role + one health-care vote + one historical written response + four submitted multiple-choice answers = **7 required response groups**. Completion grade measures completion, not accuracy. The opening role and vote are unscored; Rawls’s final question is discussion only. No exact birthday is collected. History checks: 2 embedded and 2 closing. Canonical keys remain B, D, A, C; visual option order is shuffled by alias/item.
+Assigned A/B role + one health-care vote + eight historical written responses + four submitted multiple-choice answers = **14 required response groups**. Completion grade measures completion, not accuracy. The opening role and vote are unscored; Rawls’s final question is discussion only. No exact birthday is collected. History checks: 2 embedded and 2 closing. Canonical keys remain B, D, A, C; visual option order is shuffled by alias/item.
 
 | Item | Skill | Evidence | Canonical key |
 |---|---|---|---|
@@ -39,7 +41,7 @@ Assigned A/B role + one health-care vote + one historical written response + fou
 
 Article 231 names Germany and its allies and establishes responsibility for loss and damage. It is not a complete historical explanation of the war’s origins. Distinguish the 1923 inflation crisis from the Depression. Recovery and Nazi electoral weakness in 1928 interrupt a deterministic chain. Hitler’s words are evidence of his political message, not national consensus. U.S. absence did not by itself determine the League’s effectiveness. Neither cartoon proves inevitable war.
 
-Save detailed Nazi ideology, appointment mechanics, appeasement, rearmament and particular League crises for later units. Great Migration belongs in the 1920s unit. No additional video, full DBQ, essay, third cartoon or reparations arithmetic.
+This lesson now explicitly introduces the Depression’s contribution to Nazi growth, electoral support without a majority, Hindenburg’s appointment of Hitler on January 30, 1933, conservative miscalculation, and the subsequent dismantling of democracy. Save detailed Nazi ideology, appeasement, rearmament and particular League crises for later units. Great Migration belongs in the 1920s unit. No additional video, full DBQ, essay, third cartoon or reparations arithmetic.
 
 ## Deployment and reporting
 
@@ -49,8 +51,9 @@ Save detailed Nazi ideology, appointment mechanics, appeasement, rearmament and 
 - Run `refreshDay5Report` in Apps Script to refresh `WWI_DAY5_REPORT`: assignment, skill, embedded/closing, question and A–D answer distributions. Existing dashboard code is not modified by this build; its selector may need a separate Day 5 addition.
 - Saves use the Day 4 snapshot/checksum/revision/request-ID contract, JSONP load and read-after-write verification. No shared secret, names or school IDs.
 - Opening fields: `assignedPerson` (`v0` = A/odd day; `v1` = B/even day) and `positionVote` (`v0` = higher taxes/guaranteed care; `v1` = lower taxes/personal costs). Formal Rawls question is oral discussion only; no written explanation or second vote.
-- Historical writing field: `evidenceNeeded`. Each history item also has its `_submitted` timestamp; `quizSubmitted` marks the complete closing set. Earlier-version society choices and writing, if present in saved work, remain in the snapshot and are included in PDF exports but do not count toward current completion.
+- Historical writing fields: `treatyPerspectives`, `inflationStability`, `hitlerVersailles`, `dysonClaim`, `dysonLimit`, `cartoonKnow`, `cartoonInfer`, `evidenceNeeded`. The existing `evidenceNeeded` field now serves the Don’t know / additional-evidence analysis. Each history item also has its `_submitted` timestamp; `quizSubmitted` marks the complete closing set. Earlier-version society choices and writing, if present in saved work, remain in the snapshot and are included in PDF exports but do not count toward current completion.
 - Source transcriptions are selectable and have local highlighting controls. Images enlarge without clearing answers. The local jsPDF 2.5.2 copy retains its license header. Emergency PDF uses a separate browser print window.
 
 See VERIFICATION.md for completed checks and checks still requiring the school device/network.
+
 
