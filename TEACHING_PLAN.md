@@ -14,10 +14,10 @@
 |---|---|
 | 0–5 | Thinking Is Fun! Assign A/B using the day of the month of birth (odd/even). Students select their assigned role and vote on one health-care rule. Tally each group separately; compare percentages, without assuming a difference. Reveal Rawls’s veil question and the ME illustration, then discuss orally. No written opening response or second recorded vote. Use the Versailles question as the transition. |
 | 5–12 | Guide the map and four terms. One short response comparing an Allied defense with a German objection; independent Q1. Read excerpts selectively rather than every sentence aloud. |
-| 12–21 | Distinguish hyperinflation, recovery, and Depression. Explain Nazi support, the 1933 appointment, and subsequent destruction of democracy. One sentence on hyperinflation and stability; one on Hitler’s use of Versailles. Use the inflation images as illustrations, not another discussion task. |
-| 21–26 | Identify the Allied negotiators in Dyson. Students independently answer two connected questions: claim/detail, then limits/additional evidence. No model-answer reveal or partner help. |
-| 26–30 | Two cartoons: brief Know, Infer and Don’t know entries, then independent Q2. Use phrases for visible details and one sentence for interpretation/limits. No separate oral debrief. |
-| 30–35 | Independent Q3–4. The longer Hitler excerpt includes a short explanation of prewar borders and its metaphors. |
+| 12–20 | Distinguish hyperinflation, recovery, and Depression. Explain Nazi support, the 1933 appointment, and subsequent destruction of democracy. One sentence on hyperinflation and stability; one on Hitler’s use of Versailles. Use the inflation images as illustrations, not another discussion task. |
+| 20–24 | Identify the Allied negotiators in Dyson. Students independently answer two connected questions: claim/detail, then limits/additional evidence. No model-answer reveal or partner help. |
+| 24–28 | Two cartoons: write Know and Don’t know entries, discuss Infer briefly, then independent Q2. The former written Infer response is replaced by the final unit synthesis. |
+| 28–35 | Independent Q3–4: limits of Hitler’s 1925 statement and the distinction between electoral support, appointment, and dictatorship. Finish with a 2–3 sentence unit synthesis using wartime America and the peace settlement. |
 | 35–45 | Finish missing responses, check saving, export and inspect PDF, attach and submit. No new instruction. |
 
 **Pacing constraint:** This revision increases written accountability to eight short historical responses. The 35-minute target is tight. Keep each response to one sentence or brief phrases and replace oral sharing with writing. If sources are read and discussed in full, expect 40–45 minutes of instruction; carry unfinished analysis into completion time or the next meeting rather than losing submission time.
@@ -28,14 +28,14 @@
 
 ## Accountability
 
-Assigned A/B role + one health-care vote + eight historical written responses + four submitted multiple-choice answers = **14 required response groups**. Completion grade measures completion, not accuracy. The opening role and vote are unscored; Rawls’s final question is discussion only. No exact birthday is collected. History checks: 2 embedded and 2 closing. Canonical keys remain B, D, A, C; visual option order is shuffled by alias/item.
+Assigned A/B role + one health-care vote + eight historical written responses (including the final synthesis) + four submitted multiple-choice answers = **14 required response groups**. Completion grade measures completion, not accuracy. The opening role and vote are unscored; Rawls’s final question is discussion only. No exact birthday is collected. History checks: 2 embedded and 2 closing. Canonical keys remain B, D, A, C; visual option order is shuffled by alias/item.
 
 | Item | Skill | Evidence | Canonical key |
 |---|---|---|---|
 | wwi5_practice_1 | Causation and perspective | Treaty restrictions and competing security concerns | B |
 | wwi5_practice_2 | Corroboration and limits | Bridge and Dyson cartoons | D |
 | wwi5_close_1 | Corroboration and limits | Article 160 and Hitler | A |
-| wwi5_close_2 | Causation and perspective | Inflation, recovery, Depression and later political choices | C |
+| wwi5_close_2 | Causation and perspective | Popular support, appointment and subsequent dictatorship | C |
 
 ## Preserve causal precision
 
@@ -51,7 +51,7 @@ This lesson now explicitly introduces the Depression’s contribution to Nazi gr
 - Run `refreshDay5Report` in Apps Script to refresh `WWI_DAY5_REPORT`: assignment, skill, embedded/closing, question and A–D answer distributions. Existing dashboard code is not modified by this build; its selector may need a separate Day 5 addition.
 - Saves use the Day 4 snapshot/checksum/revision/request-ID contract, JSONP load and read-after-write verification. No shared secret, names or school IDs.
 - Opening fields: `assignedPerson` (`v0` = A/odd day; `v1` = B/even day) and `positionVote` (`v0` = higher taxes/guaranteed care; `v1` = lower taxes/personal costs). Formal Rawls question is oral discussion only; no written explanation or second vote.
-- Historical writing fields: `treatyPerspectives`, `inflationStability`, `hitlerVersailles`, `dysonClaim`, `dysonLimit`, `cartoonKnow`, `cartoonInfer`, `evidenceNeeded`. The existing `evidenceNeeded` field now serves the Don’t know / additional-evidence analysis. Each history item also has its `_submitted` timestamp; `quizSubmitted` marks the complete closing set. Earlier-version society choices and writing, if present in saved work, remain in the snapshot and are included in PDF exports but do not count toward current completion.
+- Historical writing fields: `treatyPerspectives`, `inflationStability`, `hitlerVersailles`, `dysonClaim`, `dysonLimit`, `cartoonKnow`, `evidenceNeeded`, `unitSynthesis`. The existing `evidenceNeeded` field now serves the Don’t know / additional-evidence analysis. Each history item also has its `_submitted` timestamp; `quizSubmitted` marks the complete closing set. Earlier-version society choices and writing, if present in saved work, remain in the snapshot and are included in PDF exports but do not count toward current completion.
 - Source transcriptions are selectable and have local highlighting controls. Images enlarge without clearing answers. The local jsPDF 2.5.2 copy retains its license header. Emergency PDF uses a separate browser print window.
 
 See VERIFICATION.md for completed checks and checks still requiring the school device/network.

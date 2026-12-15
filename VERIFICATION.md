@@ -32,3 +32,11 @@ Do not treat simulation as a completed school-device release check. The backend 
 - Source checked: USHMM, Adolf Hitler and the Nazi Rise to Power, 1918–1933. Expanded context distinguishes Nazi electoral support, Hindenburg’s January 30, 1933 appointment and subsequent dictatorship. The 1923 and post-1929 crises remain separate.
 - No backend or scored-item schema change. Existing endpoint, namespace, keys and submission locks retained. The backend stores new writing fields in the existing snapshot contract.
 
+
+
+## Unit-ending revision
+
+- Replaced the paired-cartoon written Infer response with a final unit synthesis; Infer remains oral. Eight writing fields and 14 completion groups retained. Earlier `cartoonInfer` responses remain saved and export under their earlier prompt.
+- Revised treaty distractors to distinguish security concerns from assumed aggressive intent; revised closing Q3 to evaluate the limits of Hitler’s 1925 statement, and Q4 to distinguish electoral support, appointment and dictatorship. IDs and canonical keys B/D/A/C unchanged, so no backend redeployment is required.
+- Page labels match the teaching sequence: 5/7/8/4/4/7 minutes. Removed outdated Teacher model label. Final 7 minutes include independent checks and synthesis.
+- Syntax, field mounts, two frames per box, unchanged completion count and data-driven exports tested, including long new synthesis and retained older inference. Live school-device PDF/printing remains a teacher verification step.
